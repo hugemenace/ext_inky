@@ -1,4 +1,13 @@
-name = "Inky"
-tagline = "The official Huge Menace Blender theme"
 year = 2026
 blender_tests = true
+include = [
+    "blender_manifest.toml",
+    "CHANGELOG.md",
+    "LICENSE",
+    "gpl-3.0.txt",
+]
+pre_build = "build_theme.py"
+
+# The theme XML is built from `tokens.toml` and `inky.xml.template`, so it is not tracked.
+[generated]
+"inky.xml" = "dist/inky.xml"

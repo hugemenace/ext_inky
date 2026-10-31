@@ -1,0 +1,20 @@
+schema_version = "1.0.0"
+
+id = "inky"
+version = "0.0.0"
+name = "Inky"
+tagline = "The official Huge Menace Blender theme"
+maintainer = "Huge Menace <hello@hugemenace.co>"
+type = "theme"
+
+website = "https://extensions.hugemenace.co/inky"
+
+tags = ["Dark"]
+
+blender_version_min = "4.5.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+copyright = ["2026 Tristan S. & Ian J. (Huge Menace)"]
