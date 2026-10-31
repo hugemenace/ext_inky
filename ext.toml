@@ -1,0 +1,4 @@
+name = "Inky"
+tagline = "The official Huge Menace Blender theme"
+year = 2026
+blender_tests = true
