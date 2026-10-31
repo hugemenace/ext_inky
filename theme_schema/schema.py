@@ -65,7 +65,7 @@ class Changes:
     defaults: list[Change]
 
 
-def export(blender: str, folder: Path) -> Path:
+def export(blender: str, folder: Path, theme: Path | None = None) -> Path:
     command = [
         blender,
         "--background",
@@ -76,6 +76,7 @@ def export(blender: str, folder: Path) -> Path:
         str(EXPORT_SCRIPT),
         "--",
         str(folder),
+        *([str(theme)] if theme is not None else []),
     ]
 
     try:
@@ -94,8 +95,16 @@ def export(blender: str, folder: Path) -> Path:
 def read_schema(path: Path) -> Schema:
     try:
         version = parse_version(path.stem)
+    except VersionError as error:
+        raise SchemaError(f"cannot read {path.name}: {error}") from error
+
+    return Schema(version, read_entries(path))
+
+
+def read_entries(path: Path) -> dict[str, str]:
+    try:
         root = ElementTree.parse(path).getroot()
-    except (VersionError, ElementTree.ParseError, OSError) as error:
+    except (ElementTree.ParseError, OSError) as error:
         raise SchemaError(f"cannot read {path.name}: {error}") from error
 
     entries: dict[str, str] = {}
@@ -104,7 +113,7 @@ def read_schema(path: Path) -> Schema:
         entries[struct.tag] = f"<{struct.tag}>"
         _flatten(struct, struct.tag, entries)
 
-    return Schema(version, entries)
+    return entries
 
 
 def _flatten(struct: ElementTree.Element, path: str, entries: dict[str, str]) -> None:
