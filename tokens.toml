@@ -1,0 +1,37 @@
+# The colours `inky.xml.template` refers to, as `{group.name}`. A reference can be followed
+# by two hex digits of alpha, as in `{neutral.white}26`. Each value is a `#rrggbb` colour.
+
+# The greys, from darkest to lightest. Every grey in the theme is one of these.
+[neutral]
+shadow = "#000000"
+deep = "#0b0b0b"
+base = "#121212"
+editor = "#151515"
+panel = "#1b1b1b"
+surface = "#1e1e1e"
+raised = "#232323"
+border = "#2d2d2d"
+muted = "#555555"
+subtle = "#707070"
+text_dim = "#949494"
+text = "#aaaaaa"
+text_bright = "#bbbbbb"
+white = "#cccccc"
+
+# The main background of every editor except the 3D Viewport, the Properties editor,
+# the Outliner, Preferences, the File Browser, the top bar and the status bar.
+[editor]
+background = "#121212"
+
+[accent]
+primary = "#4772b3"
+bright = "#71a8ff"
+dim = "#334d80"
+deep = "#1d314d"
+
+# The 3D Viewport background is a radial gradient from `inner` at the centre to `outer` at the edges.
+[viewport]
+inner = "#181818"
+outer = "#0a0a0a"
+grid = "#202020"
+grid_major = "#202020"
