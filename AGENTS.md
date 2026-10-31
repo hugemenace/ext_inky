@@ -1,0 +1,45 @@
+# Inky
+
+A dark, low-contrast theme for Blender. The theme XML is built from a template and a file of named colours, so a colour is changed in one place and every setting that uses it follows.
+
+The shared conventions in `tooling/agents/conventions.md` apply here too. Read them before changing anything:
+
+@tooling/agents/conventions.md
+
+
+## Layout
+
+```
+ext_inky/
+├── blender_manifest.toml     a theme extension: type = "theme"
+├── ext.toml                  year, the files the zip includes, and the built theme as a generated file
+├── tokens.toml               the colours, by group and name
+├── inky.xml.template         every theme setting from Blender 4.5 onwards, with colours as token references
+├── build_theme.py            writes dist/inky.xml from the template and tokens; the pre_build
+├── theme_build/              the token substitution and its checks
+├── diff_theme_schema.py      lists what changed in the theme settings between Blender versions
+├── theme_schema/             exports Blender's theme, reads it as property paths, and compares two versions
+├── tests/                    pytest, the Blender tests
+└── tooling/                  ← ext_tooling (submodule, never shipped)
+```
+
+
+## Rules for This Repository
+
+- **The built theme is not tracked.** `dist/inky.xml` is build output. `package.py` runs `build_theme.py` before each package and adds the file to the zip as `inky.xml`, because `ext.toml` lists it under `generated`. Blender only finds a theme file at the top of the installed extension.
+- **Colours go through tokens.** A reference is written `{group.name}`, and can be followed by two hex digits of alpha, as in `{neutral.white}26`. Each token is a `#rrggbb` colour. The build fails on a reference to a token that does not exist, and warns about a token that nothing uses.
+  - `neutral` is the grey scale. Every grey in the template is one of its steps.
+  - `editor`, `accent` and `viewport` cover the editor backgrounds, the blue accent, and the 3D Viewport's vignette and grid.
+  - Colours that carry a meaning, such as the axis colours, keyframe types and node categories, stay literal until there is a reason to give them a token.
+  - A setting that only one place needs, such as the 3D Viewport's vertex size or the grid's axis brightness, is a literal value in the template, not a token.
+- **The template covers every supported version at once.** Blender skips a setting it does not have, and prints a line for each attribute it does not recognise. So the template holds both names of a setting that a version renamed or moved, and both point to the same token. Blender 5.0, for example, moved the handle colours from each editor to `Theme.common.curves`.
+- **New Blender versions.** Run `python diff_theme_schema.py <blender> …` with the newest supported Blender and the one before it to list the settings each version added, removed, renamed or moved. Add each new setting to the template, keeping the old name for the versions that still use it.
+- **The template keeps Blender's export layout:** one attribute per line, two spaces of indent per level, and each element named after its struct type, as `rna_xml` writes it. That keeps a diff to one line per changed setting.
+
+
+## Testing
+
+- **Pytest** covers the schema reading and comparison, and the token build: substitution, alpha, and each error.
+- **The Blender tests** run if `BLENDER_MIN` or `BLENDER_LATEST` is set. `tests/test_build.py` builds the theme, loads it into each Blender, exports the theme again, and checks that every setting that version has came out with the value in the built XML. This is what shows that the settings for both old and new versions apply.
+- **The smoke test** installs the zip into a throwaway profile on both Blenders, applies the theme the way Blender's extension system does, and checks that it becomes the current theme.
+- **Checked by hand:** how the theme looks. Load `dist/inky.xml` as the README describes, and look at the editors a change touches.
