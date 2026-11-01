@@ -13,10 +13,10 @@ raised = "#232323"
 border = "#2d2d2d"
 muted = "#555555"
 subtle = "#707070"
-text_dim = "#949494"
-text = "#aaaaaa"
-text_bright = "#bbbbbb"
-white = "#cccccc"
+text_dim = "#a6a6a6"
+text = "#c2c2c2"
+text_bright = "#d3d3d3"
+white = "#e4e4e4"
 
 # The main background of every editor except the 3D Viewport, the Properties editor,
 # the Outliner, Preferences, the File Browser, the top bar and the status bar.
