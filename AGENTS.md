@@ -34,6 +34,7 @@ ext_inky/
   - A setting that only one place needs, such as the 3D Viewport's vertex size or the grid's axis brightness, is a literal value in the template, not a token.
 - **The template covers every supported version at once.** Blender skips a setting it does not have, and prints a line for each attribute it does not recognise. So the template holds both names of a setting that a version renamed or moved, and both point to the same token. Blender 5.0, for example, moved the handle colours from each editor to `Theme.common.curves`.
 - **New Blender versions.** Run `python diff_theme_schema.py <blender> …` with the newest supported Blender and the one before it to list the settings each version added, removed, renamed or moved. Add each new setting to the template, keeping the old name for the versions that still use it.
+- **Inky's page on the extension repository shows the tokens.** Its palette and the pieces of Blender's interface around its heading are drawn from a copy of the tokens in `ext_repository`. After changing `tokens.toml`, run `python inky_tokens.py <path to ext_inky>/tokens.toml` in `ext_repository` and commit the JSON it writes there. If a change gives a setting the page draws a different token, update the reference in `ext_repository`'s `InkyInterface.astro` too.
 - **The template keeps Blender's export layout:** one attribute per line, two spaces of indent per level, and each element named after its struct type, as `rna_xml` writes it. That keeps a diff to one line per changed setting.
 
 
