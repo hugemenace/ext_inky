@@ -28,6 +28,16 @@ from theme_build.build import Built, BuildError, build, load_tokens
 
 ROOT = Path(__file__).resolve().parents[1]
 TOKENS = {"neutral.base": "#131313", "accent.primary": "#4772b3"}
+RGB = len("#rrggbb")
+
+
+# If a colour has no alpha channel, Blender drops the alpha of a `#rrggbbaa` value. A setting that gained an
+# alpha channel in a later version is written with alpha, so the older versions export only its first six digits.
+def as_loaded(expected: str | None, exported: str) -> str | None:
+    if expected is not None and len(exported) == RGB and exported.startswith("#"):
+        return expected[:RGB]
+
+    return expected
 
 
 def write_tokens(folder: Path, text: str) -> Path:
@@ -106,7 +116,7 @@ def test_blender_loads_every_value_in_the_theme(variable: str, tmp_path: Path) -
     differences = {
         path: (expected.get(path), value)
         for path, value in exported.items()
-        if not is_struct(value) and expected.get(path) != value
+        if not is_struct(value) and as_loaded(expected.get(path), value) != value
     }
 
     assert differences == {}

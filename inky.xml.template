@@ -442,7 +442,7 @@
       <ThemeCommon>
         <anim>
           <ThemeCommonAnim
-            playhead="{accent.primary}"
+            playhead="{accent.primary}ff"
             preview_range="#a14d0066"
             scene_strip_range="{neutral.shadow}80"
             channels="#194e8080"
