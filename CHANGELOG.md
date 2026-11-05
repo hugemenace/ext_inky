@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.2.0 — 2026-11-05
+
+### Features
+
+- Lighten cameras, lights, empties, speakers and edge length text in the 3D Viewport
+- Show face orientation at 75% opacity in the 3D Viewport
+- Balance the brightness and saturation of colours across every editor
+- Show the grid axes in the 3D Viewport in the same colours as the navigation gizmo
+- Darken the 3D Viewport background
+- Enlarge vertices, face dots, outlines and object origins in the 3D Viewport
+
+### Bug Fixes
+
+- Draw lights in the 3D Viewport at the same transparency whichever theme was loaded before
+
 ## 1.1.0 — 2026-11-01
 
 ### Features
