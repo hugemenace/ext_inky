@@ -1,6 +1,6 @@
 # Inky
 
-A dark, low-contrast theme for Blender. The theme XML is built from a template and a file of named colours, so a colour is changed in one place and every setting that uses it follows.
+A dark theme for Blender, with quiet greys and colours balanced in OKLCH. The theme XML is built from a template and a file of named colours, so a colour is changed in one place and every setting that uses it follows.
 
 The shared conventions in `tooling/agents/conventions.md` apply here too. Read them before changing anything:
 
