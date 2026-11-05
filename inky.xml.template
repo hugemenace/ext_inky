@@ -506,7 +506,7 @@
         object_active="#ffa028"
         camera="{neutral.text}"
         empty="{neutral.text}"
-        light="{neutral.text}"
+        light="{neutral.text}50"
         speaker="{neutral.text}"
         vertex="{neutral.shadow}"
         vertex_select="#ff7a00"
