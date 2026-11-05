@@ -492,7 +492,7 @@
       <ThemeView3D
         grid="{viewport.grid}80"
         grid_major="{viewport.grid_major}ff"
-        grid_axis_brightness="0.3"
+        grid_axis_brightness="0.5"
         clipping_border_3d="{neutral.raised}ff"
         wire="{neutral.shadow}"
         wire_edit="{neutral.shadow}"
