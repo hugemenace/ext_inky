@@ -24,8 +24,9 @@ import xml.etree.ElementTree as ElementTree
 from pathlib import Path
 from dataclasses import dataclass
 
+from .colour import ColourError, oklch_to_hex
 
-TOKEN_COLOUR = re.compile(r"#[0-9a-f]{6}", re.IGNORECASE)
+
 REFERENCE = re.compile(r"\{(?P<token>[a-z_]+\.[a-z0-9_]+)\}")
 # Blender writes each colour as `#rrggbb`, or `#rrggbbaa` if the colour has alpha.
 THEME_COLOUR = re.compile(r"#[0-9a-f]{6}(?:[0-9a-f]{2})?")
@@ -55,10 +56,13 @@ def load_tokens(path: Path) -> dict[str, str]:
             raise BuildError(f"{path.name}: {group} is not a table of colours")
 
         for name, value in table.items():  # pyright: ignore[reportUnknownVariableType]
-            if not isinstance(value, str) or not TOKEN_COLOUR.fullmatch(value):
-                raise BuildError(f"{path.name}: {group}.{name} is not a #rrggbb colour")
+            if not isinstance(value, str):
+                raise BuildError(f"{path.name}: {group}.{name} is not an oklch(L C H) colour")
 
-            tokens[f"{group}.{name}"] = value.lower()
+            try:
+                tokens[f"{group}.{name}"] = oklch_to_hex(value)
+            except ColourError as error:
+                raise BuildError(f"{path.name}: {group}.{name} {error}") from error
 
     return tokens
 

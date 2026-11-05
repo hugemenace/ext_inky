@@ -16,7 +16,7 @@ ext_inky/
 ├── tokens.toml               the colours, by group and name
 ├── inky.xml.template         every theme setting from Blender 4.5 onwards, with colours as token references
 ├── build_theme.py            writes dist/inky.xml from the template and tokens; the pre_build
-├── theme_build/              the token substitution and its checks
+├── theme_build/              the OKLCH conversion, the token substitution and its checks
 ├── diff_theme_schema.py      lists what changed in the theme settings between Blender versions
 ├── theme_schema/             exports Blender's theme, reads it as property paths, and compares two versions
 ├── tests/                    pytest, the Blender tests
@@ -27,7 +27,7 @@ ext_inky/
 ## Rules for This Repository
 
 - **The built theme is not tracked.** `dist/inky.xml` is build output. `package.py` runs `build_theme.py` before each package and adds the file to the zip as `inky.xml`, because `ext.toml` lists it under `generated`. Blender only finds a theme file at the top of the installed extension.
-- **Colours go through tokens.** A reference is written `{group.name}`, and can be followed by two hex digits of alpha, as in `{neutral.white}26`. Each token is a `#rrggbb` colour. The build fails on a reference to a token that does not exist, and warns about a token that nothing uses.
+- **Colours go through tokens.** A reference is written `{group.name}`, and can be followed by two hex digits of alpha, as in `{neutral.white}26`. Each token is an OKLCH colour, `oklch(L C H)`, which the build converts to `#rrggbb`, lowering the chroma of a colour outside sRGB until it fits. The build fails on a reference to a token that does not exist, and warns about a token that nothing uses.
   - `neutral` is the grey scale. Every grey in the template is one of its steps.
   - `editor`, `accent` and `viewport` cover the editor backgrounds, the blue accent, and the 3D Viewport's vignette and grid.
   - Colours that carry a meaning, such as the axis colours, keyframe types and node categories, stay literal until there is a reason to give them a token.

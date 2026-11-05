@@ -1,37 +1,40 @@
-# The colours `inky.xml.template` refers to, as `{group.name}`. A reference can be followed
-# by two hex digits of alpha, as in `{neutral.white}26`. Each value is a `#rrggbb` colour.
+# The colours `inky.xml.template` refers to, as `{group.name}`. A reference can be followed by
+# two hex digits of alpha, as in `{neutral.white}26`. Each value is an OKLCH colour, written
+# `oklch(L C H)` with the lightness from 0 to 1, so colours of equal lightness look equally
+# bright. The build converts each to `#rrggbb`, lowering the chroma of a colour sRGB cannot show.
 
 # The greys, from darkest to lightest. Every grey in the theme is one of these.
 [neutral]
-shadow = "#000000"
-deep = "#0b0b0b"
-base = "#121212"
-editor = "#151515"
-panel = "#1b1b1b"
-surface = "#1e1e1e"
-raised = "#232323"
-border = "#2d2d2d"
-muted = "#555555"
-subtle = "#707070"
-text_dim = "#a6a6a6"
-text = "#c2c2c2"
-text_bright = "#d3d3d3"
-white = "#e4e4e4"
+shadow = "oklch(0.000 0 0)"
+deep = "oklch(0.150 0 0)"
+base = "oklch(0.182 0 0)"
+editor = "oklch(0.196 0 0)"
+panel = "oklch(0.222 0 0)"
+surface = "oklch(0.235 0 0)"
+raised = "oklch(0.256 0 0)"
+border = "oklch(0.297 0 0)"
+muted = "oklch(0.450 0 0)"
+subtle = "oklch(0.545 0 0)"
+text_dim = "oklch(0.725 0 0)"
+text = "oklch(0.814 0 0)"
+text_bright = "oklch(0.867 0 0)"
+white = "oklch(0.919 0 0)"
 
 # The main background of every editor except the 3D Viewport, the Properties editor,
 # the Outliner, Preferences, the File Browser, the top bar and the status bar.
 [editor]
-background = "#121212"
+background = "oklch(0.182 0 0)"
 
 [accent]
-primary = "#4772b3"
-bright = "#71a8ff"
-dim = "#334d80"
-deep = "#1d314d"
+primary = "oklch(0.551 0.113 258.4)"
+bright = "oklch(0.731 0.140 259.2)"
+dim = "oklch(0.425 0.091 262.7)"
+deep = "oklch(0.311 0.057 257.0)"
 
 # The 3D Viewport background is a radial gradient from `inner` at the centre to `outer` at the edges.
 [viewport]
-inner = "#181818"
-outer = "#0a0a0a"
-grid = "#202020"
-grid_major = "#202020"
+inner = "oklch(0.209 0 0)"
+outer = "oklch(0.145 0 0)"
+grid = "oklch(0.244 0 0)"
+grid_major = "oklch(0.244 0 0)"
+

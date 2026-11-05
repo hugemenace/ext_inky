@@ -21,6 +21,7 @@ import os
 import pytest
 
 from pathlib import Path
+from theme_build.colour import ColourError, oklch_to_hex
 from tooling.lib.blender_session import BLENDERS, SKIP_REASON
 from theme_schema.schema import export, is_struct, read_entries
 from theme_build.build import Built, BuildError, build, load_tokens
@@ -48,23 +49,38 @@ def write_tokens(folder: Path, text: str) -> Path:
 
 
 def test_tokens_are_read_by_group_and_name(tmp_path: Path) -> None:
-    path = write_tokens(tmp_path, '[neutral]\nbase = "#131313"\n\n[accent]\nprimary = "#4772B3"\n')
+    path = write_tokens(
+        tmp_path, '[neutral]\nbase = "oklch(0.186 0 0)"\n\n[accent]\nprimary = "oklch(0.551 0.113 258.4)"\n',
+    )
 
     assert load_tokens(path) == TOKENS
 
 
 def test_a_token_that_is_not_a_colour_is_an_error(tmp_path: Path) -> None:
-    path = write_tokens(tmp_path, '[neutral]\nbase = "#13131380"\n')
+    path = write_tokens(tmp_path, '[neutral]\nbase = "#131313"\n')
 
-    with pytest.raises(BuildError, match="neutral.base is not a #rrggbb colour"):
+    with pytest.raises(BuildError, match=r"neutral.base is not an oklch\(L C H\) colour"):
         load_tokens(path)
 
 
 def test_a_token_outside_a_group_is_an_error(tmp_path: Path) -> None:
-    path = write_tokens(tmp_path, 'base = "#131313"\n')
+    path = write_tokens(tmp_path, 'base = "oklch(0.186 0 0)"\n')
 
     with pytest.raises(BuildError, match="base is not a table of colours"):
         load_tokens(path)
+
+
+def test_a_grey_has_equal_channels() -> None:
+    assert oklch_to_hex("oklch(0.5 0 0)") == "#636363"
+
+
+def test_a_colour_outside_srgb_keeps_its_lightness_and_hue_and_loses_chroma() -> None:
+    assert oklch_to_hex("oklch(0.8 0.3 250)") == oklch_to_hex("oklch(0.8 0.1049 250)")
+
+
+def test_a_lightness_above_one_is_an_error() -> None:
+    with pytest.raises(ColourError, match="lightness above 1"):
+        oklch_to_hex("oklch(1.2 0 0)")
 
 
 def test_references_are_replaced_and_keep_their_alpha() -> None:
