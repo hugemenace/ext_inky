@@ -9,7 +9,7 @@
         icon_alpha="1"
         icon_saturation="0.5"
         widget_emboss="{neutral.shadow}26"
-        link="#6fa9e6ff"
+        link="{accent.bright}ff"
         editor_border="{neutral.base}"
         editor_outline="{neutral.white}15"
         editor_outline_active="{neutral.white}2a"
@@ -25,24 +25,24 @@
         transparent_checker_primary="{neutral.surface}"
         transparent_checker_secondary="{neutral.panel}"
         transparent_checker_size="8"
-        axis_x="#ff3352"
-        axis_y="#8bdc00"
-        axis_z="#2890ff"
-        axis_w="#edba18"
+        axis_x="{red.bright}"
+        axis_y="{green.bright}"
+        axis_z="{blue.bright}"
+        axis_w="{amber.bright}"
         gizmo_hi="{neutral.white}"
-        gizmo_primary="#f5f14d"
-        gizmo_secondary="#63ffff"
+        gizmo_primary="{yellow.light}"
+        gizmo_secondary="{teal.light}"
         gizmo_view_align="{neutral.white}"
-        gizmo_a="#4da84d"
-        gizmo_b="#a33535"
+        gizmo_a="{green.bright}"
+        gizmo_b="{red.bright}"
         icon_scene="{neutral.text}ff"
         icon_collection="{neutral.white}ff"
-        icon_object="#e19658ff"
-        icon_object_data="#00d4a3ff"
-        icon_modifier="#74a2ffff"
-        icon_shading="#cc6670ff"
-        icon_folder="#ccad63ff"
-        icon_autokey="#ab3c48ff"
+        icon_object="{icon.object}ff"
+        icon_object_data="{icon.object_data}ff"
+        icon_modifier="{icon.modifier}ff"
+        icon_shading="{icon.shading}ff"
+        icon_folder="{icon.folder}ff"
+        icon_autokey="{icon.autokey}ff"
         icon_border_intensity="0"
         >
         <wcol_regular>
@@ -367,20 +367,20 @@
         </wcol_list_item>
         <wcol_state>
           <ThemeWidgetStateColors
-            error="#991616ff"
-            warning="#ac8737ff"
+            error="{red.dim}ff"
+            warning="{amber.dim}ff"
             info="{accent.dim}ff"
-            success="#188625ff"
-            inner_anim="#53992e"
-            inner_anim_sel="#38a600"
-            inner_key="#b3ae36"
-            inner_key_sel="#b29700"
-            inner_driven="#9000cc"
-            inner_driven_sel="#9900e6"
-            inner_overridden="#00c3c3"
-            inner_overridden_sel="#118f8f"
-            inner_changed="#cc7529"
-            inner_changed_sel="#d26400"
+            success="{green.dim}ff"
+            inner_anim="{green.dim}"
+            inner_anim_sel="{green.base}"
+            inner_key="{yellow.dim}"
+            inner_key_sel="{yellow.base}"
+            inner_driven="{purple.dim}"
+            inner_driven_sel="{purple.base}"
+            inner_overridden="{teal.dim}"
+            inner_overridden_sel="{teal.base}"
+            inner_changed="{orange.dim}"
+            inner_changed_sel="{orange.base}"
             blend="0.5"
             >
           </ThemeWidgetStateColors>
@@ -416,7 +416,7 @@
           <ThemeRegionsChannels
             back="{neutral.editor}"
             text="{neutral.text_dim}"
-            text_selected="#ffaf23"
+            text_selected="{amber.light}"
             >
           </ThemeRegionsChannels>
         </channels>
@@ -443,45 +443,45 @@
         <anim>
           <ThemeCommonAnim
             playhead="{accent.primary}ff"
-            preview_range="#a14d0066"
+            preview_range="{orange.deep}66"
             scene_strip_range="{neutral.shadow}80"
-            channels="#194e8080"
-            channels_sub="#0f2c4d80"
-            channel_group="#1a332d37"
-            channel_group_active="#216d5b67"
+            channels="{blue.dim}80"
+            channels_sub="{blue.deep}80"
+            channel_group="{teal.deep}37"
+            channel_group_active="{teal.dim}67"
             channel="{neutral.deep}99"
-            channel_selected="#60c04044"
+            channel_selected="{green.bright}44"
             keyframe="{neutral.text_dim}"
-            keyframe_selected="#ffbe33"
-            keyframe_extreme="#e8b3cc"
-            keyframe_extreme_selected="#f28080"
-            keyframe_breakdown="#b3dbe8"
-            keyframe_breakdown_selected="#54bfed"
-            keyframe_jitter="#94e575"
-            keyframe_jitter_selected="#61c042"
+            keyframe_selected="{amber.light}"
+            keyframe_extreme="{red.pale}"
+            keyframe_extreme_selected="{red.bright}"
+            keyframe_breakdown="{blue.pale}"
+            keyframe_breakdown_selected="{blue.bright}"
+            keyframe_jitter="{green.pale}"
+            keyframe_jitter_selected="{green.bright}"
             keyframe_moving_hold="{neutral.muted}"
-            keyframe_moving_hold_selected="#ffaf23"
+            keyframe_moving_hold_selected="{amber.light}"
             keyframe_generated="{neutral.border}"
             keyframe_generated_selected="#a28962"
             long_key="{neutral.white}1f"
-            long_key_selected="#ff8c0099"
+            long_key_selected="{orange.bright}99"
             >
           </ThemeCommonAnim>
         </anim>
         <curves>
           <ThemeCommonCurves
-            handle_free="#745900"
-            handle_sel_free="#ffc300"
-            handle_auto="#740d00"
-            handle_sel_auto="#ff1900"
-            handle_vect="#232374"
-            handle_sel_vect="#4444ff"
-            handle_align="#157000"
-            handle_sel_align="#72ff57"
-            handle_auto_clamped="#803060"
-            handle_sel_auto_clamped="#f090a0"
+            handle_free="{amber.dim}"
+            handle_sel_free="{amber.bright}"
+            handle_auto="{red.dim}"
+            handle_sel_auto="{red.bright}"
+            handle_vect="{blue.dim}"
+            handle_sel_vect="{blue.bright}"
+            handle_align="{green.dim}"
+            handle_sel_align="{green.bright}"
+            handle_auto_clamped="{magenta.dim}"
+            handle_sel_auto_clamped="{magenta.bright}"
             handle_vertex="{neutral.shadow}"
-            handle_vertex_select="#ff8500"
+            handle_vertex_select="{orange.bright}"
             handle_vertex_size="5"
             >
           </ThemeCommonCurves>
@@ -499,82 +499,82 @@
         edge_width="1"
         gp_wire_edit="{neutral.subtle}80"
         gp_vertex="{neutral.shadow}"
-        gp_vertex_select="#ff8500"
+        gp_vertex_select="{orange.bright}"
         gp_vertex_size="3"
-        text_grease_pencil="#7a9b14"
-        object_selected="#ed5700"
-        object_active="#ffa028"
+        text_grease_pencil="{green.base}"
+        object_selected="{orange.bright}"
+        object_active="{amber.light}"
         camera="{neutral.text}"
         empty="{neutral.text}"
         light="{neutral.text}50"
         speaker="{neutral.text}"
         vertex="{neutral.shadow}"
-        vertex_select="#ff7a00"
+        vertex_select="{orange.bright}"
         vertex_size="5"
-        edge_select="#ff9900"
-        edge_mode_select="#ffd800"
+        edge_select="{orange.bright}"
+        edge_mode_select="{yellow.light}"
         face="{neutral.white}02"
-        face_select="#ffa30033"
-        face_mode_select="#ffb70033"
+        face_select="{orange.bright}33"
+        face_mode_select="{amber.light}33"
         facedot_size="3"
         face_back="#ff0000bf"
         face_front="#0000ffbf"
-        bevel="#00a5ff"
-        seam="#db2512"
-        sharp="#00ffff"
-        crease="#cc0099"
-        freestyle="#7fff7f4d"
+        bevel="{blue.bright}"
+        seam="{red.bright}"
+        sharp="{teal.bright}"
+        crease="{magenta.bright}"
+        freestyle="{green.bright}4d"
         extra_edge_len="{neutral.white}"
-        extra_edge_angle="#4d4d00"
-        extra_face_angle="#0000cc"
-        extra_face_area="#004d00"
+        extra_edge_angle="{yellow.bright}"
+        extra_face_angle="{blue.bright}"
+        extra_face_area="{green.bright}"
         editmesh_active="{neutral.white}33"
-        normal="#22dddd"
-        vertex_normal="#2361dd"
-        split_normal="#dd23dd"
+        normal="{teal.bright}"
+        vertex_normal="{blue.bright}"
+        split_normal="{magenta.bright}"
         vertex_unreferenced="{neutral.shadow}"
-        face_retopology="#50c8ff0f"
-        nurb_uline="#909000"
-        nurb_vline="#803060"
-        nurb_sel_uline="#f0ff40"
-        nurb_sel_vline="#f090a0"
-        bone_pose="#50c8ff"
-        bone_pose_active="#8cffff"
+        face_retopology="{blue.bright}0f"
+        nurb_uline="{yellow.dim}"
+        nurb_vline="{magenta.dim}"
+        nurb_sel_uline="{yellow.bright}"
+        nurb_sel_vline="{magenta.bright}"
+        bone_pose="{blue.bright}"
+        bone_pose_active="{teal.light}"
         bone_solid="{neutral.text_dim}"
-        bone_locked_weight="#ff000080"
-        before_current_frame="#f22e23"
-        after_current_frame="#78f244"
+        bone_locked_weight="{red.bright}80"
+        before_current_frame="{red.bright}"
+        after_current_frame="{green.bright}"
         bundle_solid="{neutral.text}"
         camera_path="{neutral.shadow}"
         camera_passepartout="{neutral.shadow}"
-        skin_root="#b44d4d"
+        skin_root="{red.base}"
         view_overlay="{neutral.shadow}"
         transform="{neutral.white}"
         outline_width="1"
         object_origin_size="6"
-        text_keyframe="#ddd700"
-        vertex_bevel="#00a5ff"
-        edge_seam="#db2512"
-        edge_sharp="#00ffff"
-        edge_crease="#cc0099"
-        edge_bevel="#00a5ff"
+        text_keyframe="{yellow.bright}"
+        vertex_bevel="{blue.bright}"
+        edge_seam="{red.bright}"
+        edge_sharp="{teal.bright}"
+        edge_crease="{magenta.bright}"
+        edge_bevel="{blue.bright}"
         edge_facesel="{neutral.border}"
-        freestyle_edge_mark="#7fff7f"
-        face_dot="#ff8a00"
-        freestyle_face_mark="#7fff7f4d"
-        act_spline="#db2512"
-        handle_free="{neutral.shadow}"
-        handle_auto="#909000"
-        handle_vect="#409030"
-        handle_sel_vect="#40c030"
-        handle_align="#803060"
-        handle_sel_free="{neutral.shadow}"
-        handle_sel_auto="#f0ff40"
-        handle_sel_align="#f090a0"
+        freestyle_edge_mark="{green.bright}"
+        face_dot="{orange.bright}"
+        freestyle_face_mark="{green.bright}4d"
+        act_spline="{red.bright}"
+        handle_free="{amber.dim}"
+        handle_auto="{red.dim}"
+        handle_vect="{blue.dim}"
+        handle_sel_vect="{blue.bright}"
+        handle_align="{green.dim}"
+        handle_sel_free="{amber.bright}"
+        handle_sel_auto="{red.bright}"
+        handle_sel_align="{green.bright}"
         lastsel_point="{neutral.white}"
         frame_current="{accent.primary}"
-        paint_curve_handle="#7fff7f7f"
-        paint_curve_pivot="#ff7f7f7f"
+        paint_curve_handle="{green.bright}7f"
+        paint_curve_pivot="{red.bright}7f"
         >
         <space>
           <ThemeSpaceGradient
@@ -626,7 +626,7 @@
       <ThemeGraphEditor
         grid="{neutral.base}"
         vertex="{neutral.shadow}"
-        vertex_select="#ff8500"
+        vertex_select="{orange.bright}"
         vertex_active="{neutral.white}"
         vertex_size="6"
         frame_current="{accent.primary}"
@@ -635,26 +635,26 @@
         time_marker_line_selected="{neutral.white}b3"
         window_sliders="{neutral.subtle}"
         channels_region="{neutral.deep}"
-        dopesheet_channel="#194e80"
-        dopesheet_subchannel="#0f2c4d"
-        channel_group="#1a332d"
-        active_channels_group="#216d5b"
-        preview_range="#a14d0066"
+        dopesheet_channel="{blue.dim}"
+        dopesheet_subchannel="{blue.deep}"
+        channel_group="{teal.deep}"
+        active_channels_group="{teal.dim}"
+        preview_range="{orange.deep}66"
         vertex_bevel="{neutral.shadow}"
         vertex_unreferenced="{neutral.shadow}"
-        handle_free="{neutral.shadow}"
-        handle_auto="#909000"
-        handle_vect="#409030"
-        handle_sel_vect="#40c030"
-        handle_align="#803060"
-        handle_sel_free="{neutral.shadow}"
-        handle_sel_auto="#f0ff40"
-        handle_sel_align="#f090a0"
-        handle_auto_clamped="#994030"
-        handle_sel_auto_clamped="#f0af90"
+        handle_free="{amber.dim}"
+        handle_auto="{red.dim}"
+        handle_vect="{blue.dim}"
+        handle_sel_vect="{blue.bright}"
+        handle_align="{green.dim}"
+        handle_sel_free="{amber.bright}"
+        handle_sel_auto="{red.bright}"
+        handle_sel_align="{green.bright}"
+        handle_auto_clamped="{magenta.dim}"
+        handle_sel_auto_clamped="{magenta.bright}"
         lastsel_point="{neutral.white}"
         handle_vertex="{neutral.shadow}"
-        handle_vertex_select="#ff8500"
+        handle_vertex_select="{orange.bright}"
         handle_vertex_size="5"
         >
         <space>
@@ -692,7 +692,7 @@
             list="{neutral.editor}"
             list_title="{neutral.white}"
             list_text="{neutral.text_dim}"
-            list_text_hi="#ffaf23"
+            list_text_hi="{amber.light}"
             >
           </ThemeSpaceListGeneric>
         </space_list>
@@ -738,25 +738,25 @@
     <nla_editor>
       <ThemeNLAEditor
         grid="{neutral.panel}"
-        active_action="#99541366"
-        active_action_unset="#4d3b174d"
+        active_action="{orange.dim}66"
+        active_action_unset="{amber.deep}4d"
         strips="{neutral.deep}"
-        strips_selected="#ff8c00"
-        transition_strips="#1c2630"
-        transition_strips_selected="#2e75db"
-        meta_strips="#332642"
-        meta_strips_selected="#692196"
-        sound_strips="#2b3d3d"
-        sound_strips_selected="#1f7a7a"
-        tweak="#4df31a"
-        tweak_duplicate="#d90000"
+        strips_selected="{orange.bright}"
+        transition_strips="{blue.deep}"
+        transition_strips_selected="{blue.base}"
+        meta_strips="{purple.deep}"
+        meta_strips_selected="{purple.base}"
+        sound_strips="{teal.deep}"
+        sound_strips_selected="{teal.base}"
+        tweak="{green.bright}"
+        tweak_duplicate="{red.bright}"
         keyframe_border="{neutral.shadow}ff"
         keyframe_border_selected="{neutral.shadow}ff"
         view_sliders="{neutral.subtle}"
-        dopesheet_channel="#0f2c4d"
-        dopesheet_subchannel="#7d98b3"
+        dopesheet_channel="{blue.dim}"
+        dopesheet_subchannel="{blue.deep}"
         nla_track="{neutral.surface}"
-        preview_range="#a14d0066"
+        preview_range="{orange.deep}66"
         frame_current="{accent.primary}"
         time_scrub_background="{neutral.base}ff"
         time_marker_line="{neutral.white}4d"
@@ -797,7 +797,7 @@
             list="{neutral.editor}"
             list_title="{neutral.white}"
             list_text="{neutral.text_dim}"
-            list_text_hi="#ffaf23"
+            list_text_hi="{amber.light}"
             >
           </ThemeSpaceListGeneric>
         </space_list>
@@ -809,39 +809,39 @@
         keyframe_border="{neutral.shadow}ff"
         keyframe_border_selected="{neutral.shadow}ff"
         keyframe_scale_factor="1"
-        summary="#4d272766"
-        anim_interpolation_linear="#94e575cc"
-        anim_interpolation_constant="#e59c7bcc"
-        anim_interpolation_other="#5dbabeb3"
-        simulated_frames="#721e65ff"
-        interpolation_line="#94e575cc"
+        summary="{red.deep}66"
+        anim_interpolation_linear="{green.bright}cc"
+        anim_interpolation_constant="{orange.bright}cc"
+        anim_interpolation_other="{teal.bright}b3"
+        simulated_frames="{magenta.deep}ff"
+        interpolation_line="{green.bright}cc"
         frame_current="{accent.primary}"
         time_scrub_background="{neutral.editor}ff"
         time_marker_line="{neutral.white}4d"
         time_marker_line_selected="{neutral.white}b3"
         value_sliders="{neutral.shadow}"
         view_sliders="{neutral.text_dim}"
-        dopesheet_channel="#194e8080"
-        dopesheet_subchannel="#0f2c4d80"
+        dopesheet_channel="{blue.dim}80"
+        dopesheet_subchannel="{blue.deep}80"
         channels="{neutral.editor}99"
-        channels_selected="#60c04044"
-        channel_group="#1a332d37"
-        active_channels_group="#216d5b67"
+        channels_selected="{green.bright}44"
+        channel_group="{teal.deep}37"
+        active_channels_group="{teal.dim}67"
         long_key="{neutral.white}1f"
-        long_key_selected="#ff8c0099"
+        long_key_selected="{orange.bright}99"
         keyframe="{neutral.text_dim}"
-        keyframe_selected="#ffbe33"
-        keyframe_extreme="#e8b3cc"
-        keyframe_extreme_selected="#f28080"
-        keyframe_breakdown="#b3dbe8"
-        keyframe_breakdown_selected="#54bfed"
-        keyframe_jitter="#94e575"
-        keyframe_jitter_selected="#61c042"
+        keyframe_selected="{amber.light}"
+        keyframe_extreme="{red.pale}"
+        keyframe_extreme_selected="{red.bright}"
+        keyframe_breakdown="{blue.pale}"
+        keyframe_breakdown_selected="{blue.bright}"
+        keyframe_jitter="{green.pale}"
+        keyframe_jitter_selected="{green.bright}"
         keyframe_movehold="{neutral.muted}"
-        keyframe_movehold_selected="#ffaf23"
+        keyframe_movehold_selected="{amber.light}"
         keyframe_generated="{neutral.border}"
         keyframe_generated_selected="#a28962"
-        preview_range="#a14d0066"
+        preview_range="{orange.deep}66"
         >
         <space>
           <ThemeSpaceGeneric
@@ -878,7 +878,7 @@
             list="{neutral.editor}"
             list_title="{neutral.white}"
             list_text="{neutral.text_dim}"
-            list_text_hi="#ffaf23"
+            list_text_hi="{amber.light}"
             >
           </ThemeSpaceListGeneric>
         </space_list>
@@ -888,16 +888,16 @@
       <ThemeImageEditor
         grid="{neutral.surface}ff"
         vertex="{neutral.shadow}"
-        vertex_select="#ff8500"
+        vertex_select="{orange.bright}"
         vertex_size="3"
         face="{neutral.white}0a"
-        face_select="#ff85003c"
+        face_select="{orange.bright}3c"
         face_mode_select="{neutral.shadow}00"
         facedot_size="3"
         editmesh_active="{neutral.white}40"
         wire_edit="{neutral.text_dim}"
         edge_width="1"
-        edge_select="#ff8500"
+        edge_select="{orange.bright}"
         scope_back="{neutral.muted}ff"
         preview_stitch_face="#7f7f0033"
         preview_stitch_edge="#ff00ff33"
@@ -910,25 +910,25 @@
         metadatatext="{neutral.white}"
         vertex_bevel="{neutral.shadow}"
         vertex_unreferenced="{neutral.shadow}"
-        face_dot="#ff8500"
-        freestyle_face_mark="#7fff7f33"
+        face_dot="{orange.bright}"
+        freestyle_face_mark="{green.bright}33"
         face_retopology="{neutral.shadow}00"
         face_back="{neutral.shadow}00"
         face_front="{neutral.shadow}00"
         frame_current="{accent.primary}"
-        handle_free="{neutral.shadow}"
-        handle_auto="#909000"
-        handle_align="#803060"
-        handle_sel_free="{neutral.shadow}"
-        handle_sel_auto="#f0ff40"
-        handle_sel_align="#f090a0"
-        handle_auto_clamped="{neutral.shadow}"
-        handle_sel_auto_clamped="{neutral.shadow}"
+        handle_free="{amber.dim}"
+        handle_auto="{red.dim}"
+        handle_align="{green.dim}"
+        handle_sel_free="{amber.bright}"
+        handle_sel_auto="{red.bright}"
+        handle_sel_align="{green.bright}"
+        handle_auto_clamped="{magenta.dim}"
+        handle_sel_auto_clamped="{magenta.bright}"
         handle_vertex="{neutral.shadow}"
-        handle_vertex_select="#ffff00"
+        handle_vertex_select="{orange.bright}"
         handle_vertex_size="5"
-        paint_curve_handle="#7fff7f7f"
-        paint_curve_pivot="#ff7f7f7f"
+        paint_curve_handle="{green.bright}7f"
+        paint_curve_pivot="{red.bright}7f"
         >
         <space>
           <ThemeSpaceGeneric
@@ -972,19 +972,19 @@
     <sequence_editor>
       <ThemeSequenceEditor
         grid="{neutral.surface}"
-        movie_strip="#6282a3"
-        movieclip_strip="#8f6e56"
-        image_strip="#8c548c"
+        movie_strip="{sequencer.movie}"
+        movieclip_strip="{sequencer.movieclip}"
+        image_strip="{sequencer.image}"
         scene_strip="{neutral.subtle}"
-        audio_strip="#568f6d"
-        effect_strip="#7b5f80"
-        transition_strip="#867acc"
-        color_strip="#99995c"
-        meta_strip="#7b995c"
-        mask_strip="#8f5656"
-        text_strip="#9f926f"
+        audio_strip="{sequencer.audio}"
+        effect_strip="{sequencer.effect}"
+        transition_strip="{sequencer.transition}"
+        color_strip="{sequencer.color}"
+        meta_strip="{sequencer.meta}"
+        mask_strip="{sequencer.mask}"
+        text_strip="{sequencer.text}"
         active_strip="{neutral.white}"
-        selected_strip="#ff8f0d"
+        selected_strip="{orange.bright}"
         keyframe_border="{neutral.shadow}ff"
         keyframe_border_selected="{neutral.shadow}ff"
         preview_back="{neutral.shadow}"
@@ -999,15 +999,15 @@
         time_marker_line="{neutral.white}4d"
         time_marker_line_selected="{neutral.white}b3"
         keyframe="{neutral.text_dim}"
-        keyframe_selected="#ffbe33"
-        keyframe_breakdown="#b3dbe8"
-        keyframe_breakdown_selected="#54bfed"
+        keyframe_selected="{amber.light}"
+        keyframe_breakdown="{blue.pale}"
+        keyframe_breakdown_selected="{blue.bright}"
         keyframe_movehold="{neutral.muted}"
-        keyframe_movehold_selected="#ffaf23"
+        keyframe_movehold_selected="{amber.light}"
         keyframe_generated="{neutral.border}"
         keyframe_generated_selected="#a28962"
-        draw_action="#50c8ff"
-        preview_range="#a14d0066"
+        draw_action="{blue.bright}"
+        preview_range="{orange.deep}66"
         >
         <space>
           <ThemeSpaceGeneric
@@ -1093,14 +1093,14 @@
         line_numbers_background="{neutral.editor}"
         selected_text="{neutral.border}"
         cursor="{accent.bright}"
-        syntax_builtin="#e62e67"
-        syntax_symbols="#ff734d"
-        syntax_special="#689d06"
-        syntax_preprocessor="#9c73e6"
-        syntax_reserved="#c4753b"
+        syntax_builtin="{red.bright}"
+        syntax_symbols="{orange.bright}"
+        syntax_special="{green.bright}"
+        syntax_preprocessor="{purple.bright}"
+        syntax_reserved="{amber.bright}"
         syntax_comment="{neutral.subtle}"
-        syntax_string="#e6d573"
-        syntax_numbers="#48d9e6"
+        syntax_string="{yellow.bright}"
+        syntax_numbers="{teal.bright}"
         >
         <space>
           <ThemeSpaceGeneric
@@ -1138,35 +1138,35 @@
       <ThemeNodeEditor
         grid="{neutral.surface}"
         node_outline="{neutral.white}26"
-        node_selected="#ed5700"
+        node_selected="{orange.bright}"
         node_active="{neutral.white}"
         wire="{neutral.base}ff"
         wire_inner="{neutral.subtle}"
         wire_select="{neutral.white}b3"
         node_backdrop="{neutral.surface}ff"
-        converter_node="#246283"
-        color_node="#6e6e23"
-        group_node="#374725"
+        converter_node="{node.converter}"
+        color_node="{node.color}"
+        group_node="{node.group}"
         group_socket_node="{neutral.editor}"
         frame_node="{neutral.deep}cc"
-        matte_node="#5a3838"
-        distor_node="#3e5a5b"
+        matte_node="{node.matte}"
+        distor_node="{node.distor}"
         noodle_curving="4"
         grid_levels="3"
         dash_alpha="0.5"
-        input_node="#82354c"
-        output_node="#3e232a"
-        filter_node="#412b51"
-        vector_node="#3c3c83"
-        texture_node="#79461d"
-        shader_node="#2b652b"
-        script_node="#203c3c"
-        geometry_node="#1d725e"
-        attribute_node="#1d2546"
-        simulation_zone="#66416233"
-        repeat_zone="#76512f33"
-        foreach_geometry_element_zone="#33527f33"
-        closure_zone="#7d7d3a33"
+        input_node="{node.input}"
+        output_node="{node.output}"
+        filter_node="{node.filter}"
+        vector_node="{node.vector}"
+        texture_node="{node.texture}"
+        shader_node="{node.shader}"
+        script_node="{node.script}"
+        geometry_node="{node.geometry}"
+        attribute_node="{node.attribute}"
+        simulation_zone="{node.simulation_zone}33"
+        repeat_zone="{node.repeat_zone}33"
+        foreach_geometry_element_zone="{node.foreach_geometry_element_zone}33"
+        closure_zone="{node.closure_zone}33"
         selected_text="{neutral.muted}"
         pattern_node="{neutral.muted}"
         layout_node="{neutral.muted}"
@@ -1206,7 +1206,7 @@
             list="{neutral.surface}"
             list_title="{neutral.white}"
             list_text="{neutral.text_dim}"
-            list_text_hi="#ffaf23"
+            list_text_hi="{amber.light}"
             >
           </ThemeSpaceListGeneric>
         </space_list>
@@ -1214,12 +1214,12 @@
     </node_editor>
     <outliner>
       <ThemeOutliner
-        match="#337f33"
+        match="{green.dim}"
         selected_highlight="{accent.deep}"
         active="{accent.dim}"
-        selected_object="#e96a00"
-        active_object="#ffaf29"
-        edited_object="#00806266"
+        selected_object="{orange.bright}"
+        active_object="{amber.light}"
+        edited_object="{teal.dim}66"
         row_alternate="{neutral.white}04"
         >
         <space>
@@ -1261,11 +1261,11 @@
         info_error_text="{neutral.white}"
         info_warning_text="{neutral.white}"
         info_info_text="{neutral.white}"
-        info_debug="#6b3293ff"
+        info_debug="{purple.dim}ff"
         info_debug_text="{neutral.white}"
-        info_property="#236666ff"
+        info_property="{teal.dim}ff"
         info_property_text="{neutral.white}"
-        info_operator="#235266ff"
+        info_operator="{blue.dim}ff"
         info_operator_text="{neutral.white}"
         >
         <space>
@@ -1340,8 +1340,8 @@
       <ThemeConsole
         line_output="{accent.bright}"
         line_input="{neutral.text_bright}"
-        line_info="#95d600"
-        line_error="#ff4d84"
+        line_info="{green.bright}"
+        line_error="{red.bright}"
         cursor="{accent.bright}"
         select="{neutral.white}30"
         >
@@ -1381,15 +1381,15 @@
       <ThemeClipEditor
         grid="{neutral.base}ff"
         marker_outline="{neutral.shadow}"
-        marker="#808000"
+        marker="{yellow.dim}"
         active_marker="{neutral.white}"
-        selected_marker="#ffff00"
-        disabled_marker="#7f0000"
+        selected_marker="{yellow.light}"
+        disabled_marker="{red.deep}"
         locked_marker="{neutral.muted}"
-        path_before="#ff0000"
-        path_after="#0000ff"
-        path_keyframe_before="#ffc4c4"
-        path_keyframe_after="#c4c4ff"
+        path_before="{red.bright}"
+        path_after="{blue.bright}"
+        path_keyframe_before="{red.pale}"
+        path_keyframe_after="{blue.pale}"
         metadatabg="{neutral.shadow}"
         metadatatext="{neutral.white}"
         frame_current="{accent.primary}"
@@ -1397,18 +1397,18 @@
         time_marker_line="{neutral.white}4d"
         time_marker_line_selected="{neutral.white}b3"
         strips="{neutral.white}"
-        strips_selected="#ff8c00"
-        preview_range="#a14d0066"
-        handle_free="{neutral.shadow}"
-        handle_auto="#909000"
-        handle_align="#803060"
-        handle_sel_free="{neutral.shadow}"
-        handle_sel_auto="#f0ff40"
-        handle_sel_align="#f090a0"
-        handle_auto_clamped="#994030"
-        handle_sel_auto_clamped="#f0af90"
+        strips_selected="{orange.bright}"
+        preview_range="{orange.deep}66"
+        handle_free="{amber.dim}"
+        handle_auto="{red.dim}"
+        handle_align="{green.dim}"
+        handle_sel_free="{amber.bright}"
+        handle_sel_auto="{red.bright}"
+        handle_sel_align="{green.bright}"
+        handle_auto_clamped="{magenta.dim}"
+        handle_sel_auto_clamped="{magenta.bright}"
         handle_vertex="{neutral.shadow}"
-        handle_vertex_select="#ff8500"
+        handle_vertex_select="{orange.bright}"
         handle_vertex_size="5"
         >
         <space>
@@ -1446,7 +1446,7 @@
             list="{neutral.surface}"
             list_title="{neutral.white}"
             list_text="{neutral.text_dim}"
-            list_text_hi="#ffaf23"
+            list_text_hi="{amber.light}"
             >
           </ThemeSpaceListGeneric>
         </space_list>
@@ -1559,7 +1559,7 @@
             list="{neutral.surface}"
             list_title="{neutral.text}"
             list_text="{neutral.text_dim}"
-            list_text_hi="#ffaf23"
+            list_text_hi="{amber.light}"
             >
           </ThemeSpaceListGeneric>
         </space_list>
@@ -1567,86 +1567,86 @@
     </spreadsheet>
     <bone_color_sets>
       <ThemeBoneColorSet
-        normal="#9a0000"
-        select="#bd1111"
-        active="#f70a0a"
+        normal="{bone.set_01_normal}"
+        select="{bone.set_01_select}"
+        active="{bone.set_01_active}"
         show_colored_constraints="FALSE"
         >
       </ThemeBoneColorSet>
       <ThemeBoneColorSet
-        normal="#f74018"
-        select="#f66913"
-        active="#fa9900"
+        normal="{bone.set_02_normal}"
+        select="{bone.set_02_select}"
+        active="{bone.set_02_active}"
         show_colored_constraints="FALSE"
         >
       </ThemeBoneColorSet>
       <ThemeBoneColorSet
-        normal="#1e9109"
-        select="#59b70b"
-        active="#83ef1d"
+        normal="{bone.set_03_normal}"
+        select="{bone.set_03_select}"
+        active="{bone.set_03_active}"
         show_colored_constraints="FALSE"
         >
       </ThemeBoneColorSet>
       <ThemeBoneColorSet
-        normal="#0a3694"
-        select="#3667df"
-        active="#5ec1ef"
+        normal="{bone.set_04_normal}"
+        select="{bone.set_04_select}"
+        active="{bone.set_04_active}"
         show_colored_constraints="FALSE"
         >
       </ThemeBoneColorSet>
       <ThemeBoneColorSet
-        normal="#a9294e"
-        select="#c1416a"
-        active="#f05d91"
+        normal="{bone.set_05_normal}"
+        select="{bone.set_05_select}"
+        active="{bone.set_05_active}"
         show_colored_constraints="FALSE"
         >
       </ThemeBoneColorSet>
       <ThemeBoneColorSet
-        normal="#430c78"
-        select="#543aa3"
-        active="#8764d5"
+        normal="{bone.set_06_normal}"
+        select="{bone.set_06_select}"
+        active="{bone.set_06_active}"
         show_colored_constraints="FALSE"
         >
       </ThemeBoneColorSet>
       <ThemeBoneColorSet
-        normal="#24785a"
-        select="#3c9579"
-        active="#6fb6ab"
+        normal="{bone.set_07_normal}"
+        select="{bone.set_07_select}"
+        active="{bone.set_07_active}"
         show_colored_constraints="FALSE"
         >
       </ThemeBoneColorSet>
       <ThemeBoneColorSet
-        normal="#4b707c"
-        select="#6a8691"
-        active="#9bc2cd"
+        normal="{bone.set_08_normal}"
+        select="{bone.set_08_select}"
+        active="{bone.set_08_active}"
         show_colored_constraints="FALSE"
         >
       </ThemeBoneColorSet>
       <ThemeBoneColorSet
-        normal="#f4c90c"
-        select="#eec236"
-        active="#f3ff00"
+        normal="{bone.set_09_normal}"
+        select="{bone.set_09_select}"
+        active="{bone.set_09_active}"
         show_colored_constraints="FALSE"
         >
       </ThemeBoneColorSet>
       <ThemeBoneColorSet
         normal="{neutral.editor}"
-        select="#484c56"
+        select="{bone.set_10_select}"
         active="{neutral.white}"
         show_colored_constraints="FALSE"
         >
       </ThemeBoneColorSet>
       <ThemeBoneColorSet
-        normal="#6f2f6a"
-        select="#9845be"
-        active="#d330d6"
+        normal="{bone.set_11_normal}"
+        select="{bone.set_11_select}"
+        active="{bone.set_11_active}"
         show_colored_constraints="FALSE"
         >
       </ThemeBoneColorSet>
       <ThemeBoneColorSet
-        normal="#6c8e22"
-        select="#7fb022"
-        active="#bbef5b"
+        normal="{bone.set_12_normal}"
+        select="{bone.set_12_select}"
+        active="{bone.set_12_active}"
         show_colored_constraints="FALSE"
         >
       </ThemeBoneColorSet>
@@ -1658,16 +1658,16 @@
         >
       </ThemeBoneColorSet>
       <ThemeBoneColorSet
-        normal="#834326"
-        select="#8b5811"
-        active="#bd6a11"
+        normal="{bone.set_14_normal}"
+        select="{bone.set_14_select}"
+        active="{bone.set_14_active}"
         show_colored_constraints="FALSE"
         >
       </ThemeBoneColorSet>
       <ThemeBoneColorSet
-        normal="#08310e"
-        select="#1c430b"
-        active="#34622b"
+        normal="{bone.set_15_normal}"
+        select="{bone.set_15_select}"
+        active="{bone.set_15_active}"
         show_colored_constraints="FALSE"
         >
       </ThemeBoneColorSet>
@@ -1709,69 +1709,69 @@
     </bone_color_sets>
     <collection_color>
       <ThemeCollectionColor
-        color="#e2605b"
+        color="{collection.colour_01}"
         >
       </ThemeCollectionColor>
       <ThemeCollectionColor
-        color="#f1a355"
+        color="{collection.colour_02}"
         >
       </ThemeCollectionColor>
       <ThemeCollectionColor
-        color="#f1dc55"
+        color="{collection.colour_03}"
         >
       </ThemeCollectionColor>
       <ThemeCollectionColor
-        color="#7bcc7b"
+        color="{collection.colour_04}"
         >
       </ThemeCollectionColor>
       <ThemeCollectionColor
-        color="#5db6ea"
+        color="{collection.colour_05}"
         >
       </ThemeCollectionColor>
       <ThemeCollectionColor
-        color="#8d59da"
+        color="{collection.colour_06}"
         >
       </ThemeCollectionColor>
       <ThemeCollectionColor
-        color="#c673b8"
+        color="{collection.colour_07}"
         >
       </ThemeCollectionColor>
       <ThemeCollectionColor
-        color="#7a5441"
+        color="{collection.colour_08}"
         >
       </ThemeCollectionColor>
     </collection_color>
     <strip_color>
       <ThemeStripColor
-        color="#cc5a52"
+        color="{strip.colour_01}"
         >
       </ThemeStripColor>
       <ThemeStripColor
-        color="#cc8a48"
+        color="{strip.colour_02}"
         >
       </ThemeStripColor>
       <ThemeStripColor
-        color="#b3a33f"
+        color="{strip.colour_03}"
         >
       </ThemeStripColor>
       <ThemeStripColor
-        color="#5c995c"
+        color="{strip.colour_04}"
         >
       </ThemeStripColor>
       <ThemeStripColor
-        color="#519fcc"
+        color="{strip.colour_05}"
         >
       </ThemeStripColor>
       <ThemeStripColor
-        color="#8d59da"
+        color="{strip.colour_06}"
         >
       </ThemeStripColor>
       <ThemeStripColor
-        color="#c673b8"
+        color="{strip.colour_07}"
         >
       </ThemeStripColor>
       <ThemeStripColor
-        color="#996952"
+        color="{strip.colour_08}"
         >
       </ThemeStripColor>
       <ThemeStripColor

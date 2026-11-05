@@ -19,10 +19,11 @@
 
 import os
 import pytest
+import tomllib
 
 from pathlib import Path
-from theme_build.colour import ColourError, oklch_to_hex
 from tooling.lib.blender_session import BLENDERS, SKIP_REASON
+from theme_build.colour import OKLCH, ColourError, oklch_to_hex
 from theme_schema.schema import export, is_struct, read_entries
 from theme_build.build import Built, BuildError, build, load_tokens
 
@@ -30,6 +31,9 @@ from theme_build.build import Built, BuildError, build, load_tokens
 ROOT = Path(__file__).resolve().parents[1]
 TOKENS = {"neutral.base": "#131313", "accent.primary": "#4772b3"}
 RGB = len("#rrggbb")
+HUES = ["red", "orange", "amber", "yellow", "green", "teal", "blue", "purple", "magenta"]
+# Yellow looks muddy and red washed out at the same lightness as the other hues, so each is offset from every tier.
+LIGHTNESS_OFFSETS = {"yellow": 0.05, "red": -0.03}
 
 
 # If a colour has no alpha channel, Blender drops the alpha of a `#rrggbbaa` value. A setting that gained an
@@ -117,6 +121,23 @@ def test_the_theme_builds_from_its_tokens() -> None:
 
 
 # The theme holds the properties of every supported Blender version, and each version loads the ones it has.
+def test_each_tier_has_one_lightness_and_chroma_across_the_hues() -> None:
+    with (ROOT / "tokens.toml").open("rb") as file:
+        groups = tomllib.load(file)
+
+    tiers: dict[str, set[tuple[float, float]]] = {}
+
+    for hue in HUES:
+        for tier, value in groups[hue].items():
+            match = OKLCH.fullmatch(value)
+
+            assert match is not None
+            lightness = round(float(match["lightness"]) - LIGHTNESS_OFFSETS.get(hue, 0), 3)
+            tiers.setdefault(tier, set()).add((lightness, float(match["chroma"])))
+
+    assert {tier: len(values) for tier, values in tiers.items()} == dict.fromkeys(tiers, 1)
+
+
 # Every property the theme sets is checked against the value Blender exports after the theme is loaded.
 @pytest.mark.skipif(not BLENDERS, reason=SKIP_REASON)
 @pytest.mark.parametrize("variable", BLENDERS)

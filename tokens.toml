@@ -38,3 +38,180 @@ outer = "oklch(0.145 0 0)"
 grid = "oklch(0.244 0 0)"
 grid_major = "oklch(0.244 0 0)"
 
+# The hues. Each group holds the tiers its hue uses, and a tier has one lightness
+# and chroma for every hue, so colours in the same role look equally bright:
+#
+#   pale     0.86  0.062  unselected keyframe types and clip path keyframes
+#   light    0.85  0.147  active and highlighted: the active object, selected keyframes, gizmos
+#   bright   0.74  0.185  overlays on the viewport, such as axes, selection and handles
+#   base     0.64  0.147  widget states and NLA strips when selected
+#   dim      0.50  0.123  unselected handles and lines, widget states, status messages
+#   deep     0.36  0.085  tinted backgrounds: channels, strips, the dope sheet summary
+#
+# Yellow is 0.05 lighter and red 0.03 darker than each tier, since at an equal lightness yellow
+# looks muddy and red looks washed out. The build lowers the chroma a hue cannot reach in sRGB.
+[red]
+pale = "oklch(0.830 0.062 29.0)"
+bright = "oklch(0.710 0.185 29.0)"
+base = "oklch(0.610 0.147 29.0)"
+dim = "oklch(0.470 0.123 29.0)"
+deep = "oklch(0.330 0.085 29.0)"
+
+[orange]
+bright = "oklch(0.740 0.185 55.0)"
+base = "oklch(0.640 0.147 55.0)"
+dim = "oklch(0.500 0.123 55.0)"
+deep = "oklch(0.360 0.085 55.0)"
+
+[amber]
+light = "oklch(0.850 0.147 74.0)"
+bright = "oklch(0.740 0.185 74.0)"
+dim = "oklch(0.500 0.123 74.0)"
+deep = "oklch(0.360 0.085 74.0)"
+
+[yellow]
+light = "oklch(0.900 0.147 108.0)"
+bright = "oklch(0.790 0.185 108.0)"
+base = "oklch(0.690 0.147 108.0)"
+dim = "oklch(0.550 0.123 108.0)"
+
+[green]
+pale = "oklch(0.860 0.062 139.0)"
+bright = "oklch(0.740 0.185 139.0)"
+base = "oklch(0.640 0.147 139.0)"
+dim = "oklch(0.500 0.123 139.0)"
+
+[teal]
+light = "oklch(0.850 0.147 195.0)"
+bright = "oklch(0.740 0.185 195.0)"
+base = "oklch(0.640 0.147 195.0)"
+dim = "oklch(0.500 0.123 195.0)"
+deep = "oklch(0.360 0.085 195.0)"
+
+[blue]
+pale = "oklch(0.860 0.062 249.0)"
+bright = "oklch(0.740 0.185 249.0)"
+base = "oklch(0.640 0.147 249.0)"
+dim = "oklch(0.500 0.123 249.0)"
+deep = "oklch(0.360 0.085 249.0)"
+
+[purple]
+bright = "oklch(0.740 0.185 308.0)"
+base = "oklch(0.640 0.147 308.0)"
+dim = "oklch(0.500 0.123 308.0)"
+deep = "oklch(0.360 0.085 308.0)"
+
+[magenta]
+bright = "oklch(0.740 0.185 328.0)"
+dim = "oklch(0.500 0.123 328.0)"
+deep = "oklch(0.360 0.085 328.0)"
+
+# The Video Sequencer's strip types, which keep Blender's hues with one lightness and chroma.
+[sequencer]
+audio = "oklch(0.600 0.100 157.0)"
+color = "oklch(0.600 0.100 108.0)"
+effect = "oklch(0.600 0.100 321.0)"
+image = "oklch(0.600 0.100 327.0)"
+mask = "oklch(0.600 0.100 20.0)"
+meta = "oklch(0.600 0.100 130.0)"
+movie = "oklch(0.600 0.100 250.0)"
+movieclip = "oklch(0.600 0.100 57.0)"
+text = "oklch(0.600 0.100 90.0)"
+transition = "oklch(0.600 0.100 289.0)"
+
+# The icon colours in the Outliner and the Properties editor keep Blender's hue for
+# each kind of data, at the bright tier, or the base tier for the autokey button.
+[icon]
+object = "oklch(0.74 0.123 59)"
+object_data = "oklch(0.740 0.185 168.5)"
+modifier = "oklch(0.740 0.185 263.3)"
+shading = "oklch(0.740 0.185 15.4)"
+folder = "oklch(0.74 0.101 87.3)"
+autokey = "oklch(0.640 0.147 17.5)"
+
+# Node headers and zones keep Blender's hue for each type, with one lightness and chroma for each.
+[node]
+attribute = "oklch(0.380 0.085 272.0)"
+color = "oklch(0.380 0.085 109.0)"
+converter = "oklch(0.380 0.085 236.0)"
+distor = "oklch(0.380 0.085 199.0)"
+filter = "oklch(0.380 0.085 310.0)"
+geometry = "oklch(0.380 0.085 173.0)"
+group = "oklch(0.380 0.085 129.0)"
+input = "oklch(0.380 0.085 4.0)"
+matte = "oklch(0.380 0.085 20.0)"
+output = "oklch(0.380 0.085 3.0)"
+script = "oklch(0.380 0.085 196.0)"
+shader = "oklch(0.380 0.085 144.0)"
+texture = "oklch(0.380 0.085 56.0)"
+vector = "oklch(0.380 0.085 280.0)"
+closure_zone = "oklch(0.500 0.085 109.0)"
+foreach_geometry_element_zone = "oklch(0.500 0.085 258.0)"
+repeat_zone = "oklch(0.500 0.085 62.0)"
+simulation_zone = "oklch(0.500 0.085 331.0)"
+
+# The colour tags for collections and for strips, which keep Blender's hues with one lightness
+# and chroma for each set. The brown in each set is darker and greyer, as a brown has to be.
+[collection]
+colour_01 = "oklch(0.720 0.162 25.0)"
+colour_02 = "oklch(0.720 0.162 64.0)"
+colour_03 = "oklch(0.720 0.162 100.0)"
+colour_04 = "oklch(0.720 0.162 144.0)"
+colour_05 = "oklch(0.720 0.162 237.0)"
+colour_06 = "oklch(0.720 0.162 299.0)"
+colour_07 = "oklch(0.720 0.162 333.0)"
+colour_08 = "oklch(0.520 0.060 47.0)"
+
+[strip]
+colour_01 = "oklch(0.640 0.138 26.0)"
+colour_02 = "oklch(0.640 0.138 64.0)"
+colour_03 = "oklch(0.640 0.138 100.0)"
+colour_04 = "oklch(0.640 0.138 144.0)"
+colour_05 = "oklch(0.640 0.138 236.0)"
+colour_06 = "oklch(0.640 0.138 299.0)"
+colour_07 = "oklch(0.640 0.138 333.0)"
+colour_08 = "oklch(0.520 0.060 46.0)"
+
+# Bone colour sets keep each set's hue and chroma, so the greyer sets stay
+# grey. Normal, selected and active have one lightness each across every set.
+[bone]
+set_01_active = "oklch(0.780 0.185 28.0)"
+set_01_normal = "oklch(0.500 0.185 28.0)"
+set_01_select = "oklch(0.620 0.185 28.0)"
+set_02_active = "oklch(0.780 0.185 45.0)"
+set_02_normal = "oklch(0.500 0.185 45.0)"
+set_02_select = "oklch(0.620 0.185 45.0)"
+set_03_active = "oklch(0.780 0.185 136.0)"
+set_03_normal = "oklch(0.500 0.185 136.0)"
+set_03_select = "oklch(0.620 0.185 136.0)"
+set_04_active = "oklch(0.780 0.185 264.0)"
+set_04_normal = "oklch(0.500 0.185 264.0)"
+set_04_select = "oklch(0.620 0.185 264.0)"
+set_05_active = "oklch(0.780 0.166 4.0)"
+set_05_normal = "oklch(0.500 0.166 4.0)"
+set_05_select = "oklch(0.620 0.166 4.0)"
+set_06_active = "oklch(0.780 0.161 289.0)"
+set_06_normal = "oklch(0.500 0.161 289.0)"
+set_06_select = "oklch(0.620 0.161 289.0)"
+set_07_active = "oklch(0.780 0.096 169.0)"
+set_07_normal = "oklch(0.500 0.096 169.0)"
+set_07_select = "oklch(0.620 0.096 169.0)"
+set_08_active = "oklch(0.780 0.036 224.0)"
+set_08_normal = "oklch(0.500 0.036 224.0)"
+set_08_select = "oklch(0.620 0.036 224.0)"
+set_09_active = "oklch(0.780 0.155 90.0)"
+set_09_normal = "oklch(0.500 0.155 90.0)"
+set_09_select = "oklch(0.620 0.155 90.0)"
+set_10_select = "oklch(0.620 0.017 268.0)"
+set_11_active = "oklch(0.780 0.185 314.0)"
+set_11_normal = "oklch(0.500 0.185 314.0)"
+set_11_select = "oklch(0.620 0.185 314.0)"
+set_12_active = "oklch(0.780 0.170 128.0)"
+set_12_normal = "oklch(0.500 0.170 128.0)"
+set_12_select = "oklch(0.620 0.170 128.0)"
+set_14_active = "oklch(0.780 0.104 68.0)"
+set_14_normal = "oklch(0.500 0.104 68.0)"
+set_14_select = "oklch(0.620 0.104 68.0)"
+set_15_active = "oklch(0.780 0.094 138.0)"
+set_15_normal = "oklch(0.500 0.094 138.0)"
+set_15_select = "oklch(0.620 0.094 138.0)"
