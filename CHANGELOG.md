@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.0 — 2026-11-06
+
+### Features
+
+- Draw wireframes in white and widen edges in the 3D Viewport
+- Enlarge vertices and face dots in the UV Editor
+- Balance the blue accent across its shades
+
 ## 1.2.0 — 2026-11-05
 
 ### Features
