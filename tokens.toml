@@ -26,10 +26,10 @@ white = "oklch(0.919 0 0)"
 background = "oklch(0.182 0 0)"
 
 [accent]
-primary = "oklch(0.551 0.113 258.4)"
-bright = "oklch(0.731 0.140 259.2)"
-dim = "oklch(0.425 0.091 262.7)"
-deep = "oklch(0.311 0.057 257.0)"
+bright = "oklch(0.711 0.13 258)"
+primary = "oklch(0.551 0.12 258)"
+dim = "oklch(0.431 0.10 258)"
+deep = "oklch(0.321 0.08 258)"
 
 # The 3D Viewport background is a radial gradient from `inner` at the centre to `outer` at the edges.
 [viewport]
