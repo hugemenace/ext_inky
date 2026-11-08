@@ -79,12 +79,6 @@ The theme is built from two files:
 blender --factory-startup --python-expr "import bpy; bpy.ops.script.execute_preset(filepath='dist/inky.xml', menu_idname='USERPREF_MT_interface_theme_presets')"
 ```
 
-[Inky's page](https://extensions.hugemenace.co/inky) shows the palette and pieces of Blender's interface in the theme's colours, from a copy of the tokens in [ext_repository](https://github.com/hugemenace/ext_repository). After changing `tokens.toml`, update that copy by running this in a checkout of ext_repository:
-
-```
-python inky_tokens.py ../ext_inky/tokens.toml
-```
-
 ## Contributing
 
 Contributions are welcome. Before changing anything, read [AGENTS.md](AGENTS.md) for how this repository fits together, and [tooling/agents/conventions.md](https://github.com/hugemenace/ext_tooling/blob/main/agents/conventions.md) for the style, naming and commit conventions every Huge Menace repository follows. Both apply to people and coding agents alike.
