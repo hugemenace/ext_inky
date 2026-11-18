@@ -35,9 +35,9 @@ LMS_TO_LINEAR_RGB = (
     (-0.0041960863, -0.7034186147, 1.7076147010),
 )
 
-# Enough halvings of the chroma to land within one step of an 8-bit channel.
+# Enough halvings of the chroma to come within one step of an 8-bit channel.
 GAMUT_STEPS = 24
-# Allows for the rounding in the matrices, so a grey or a colour on the gamut's edge isn't reduced.
+# Allows for the rounding in the matrices, so a grey or a colour on the gamut's edge is not reduced.
 GAMUT_TOLERANCE = 1e-6
 CHANNEL_MAX = 255
 
