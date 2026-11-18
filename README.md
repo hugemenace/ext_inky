@@ -49,7 +49,7 @@ Blender doesn't update an extension installed from disk. Install the next releas
 
 Blender applies Inky as soon as it is installed. To switch between Inky and another theme, open **Edit › Preferences › Themes** and choose a theme from the presets menu at the top. **Blender Dark** is Blender's own theme.
 
-[Inky Automator](https://github.com/hugemenace/ext_inky_automator) is an optional companion add-on. It sets up every 3D Viewport for Inky in one click, with its matcap, cavity and overlays, and adapts the wire and vertex colours as you work, so curves and wireframes stay easy to see against the dark viewport.
+[Inky Automator](https://github.com/hugemenace/ext_inky_automator) is an optional companion extension. It sets up every 3D Viewport for Inky in one click, with its matcap, cavity and overlays, and adapts the wire and vertex colours as you work, so curves and wireframes stay easy to see against the dark viewport.
 
 ## Reporting Issues
 
