@@ -23,6 +23,7 @@ import argparse
 import tempfile
 
 from pathlib import Path
+from itertools import pairwise
 from tooling.lib.exit_codes import SUCCESS, FAILURE, USAGE_ERROR
 from theme_schema.schema import (
     Pair, Schema, Changes, SchemaError, export, compare, is_struct, read_schema, group_by_struct, count_properties,
@@ -139,7 +140,7 @@ def main() -> int:
 
         return USAGE_ERROR
 
-    for older, newer in zip(schemas, schemas[1:]):
+    for older, newer in pairwise(schemas):
         print("\n".join(_report(older, newer, compare(older, newer), arguments.defaults)), end="\n\n")
 
     print(_summary(schemas))
