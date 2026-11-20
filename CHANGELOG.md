@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.0 — 2026-11-20
+
+### Features
+
+- Lower the opacity of the face orientation colours to 50%
+
 ## 1.3.0 — 2026-11-06
 
 ### Features
