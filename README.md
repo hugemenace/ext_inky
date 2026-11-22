@@ -60,12 +60,13 @@ Report bugs and request features on the [issue tracker](https://github.com/hugem
 ```
 git clone --recursive https://github.com/hugemenace/ext_inky.git
 cd ext_inky
+python tooling/bootstrap.py
 python tooling/bootstrap.py --hook
 python tooling/check.py
 ```
 
 - `--recursive` checks out the `tooling/` submodule, the shared tooling. In a clone made without it, run `git submodule update --init`.
-- `bootstrap.py` needs Python 3.14, the version CI uses. It creates `.venv` with the development dependencies, and `--hook` installs a hook that checks commit messages.
+- `bootstrap.py` needs Python 3.14, the version CI uses. It creates `.venv` with the development dependencies. Then `--hook` installs git hooks that check the formatting of the staged files and the commit message before each commit.
 - `check.py` runs every check a release needs. The tests and the smoke test need `BLENDER_MIN` and `BLENDER_LATEST` set to Blender 4.5.0 and the latest release. Leave the smoke test out with `--skip smoke`.
 
 The theme is built from two files:
