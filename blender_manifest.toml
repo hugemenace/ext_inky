@@ -3,7 +3,7 @@ schema_version = "1.0.0"
 id = "inky"
 version = "1.4.0"
 name = "Inky"
-tagline = "The official Huge Menace Blender theme"
+tagline = "Dark UI theme with muted gray tones and balanced colors"
 maintainer = "Huge Menace <hello@hugemenace.co>"
 type = "theme"
 

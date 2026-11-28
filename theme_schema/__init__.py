@@ -12,6 +12,6 @@
 #  ▝▏    ▜█▖
 #        ▝█▏
 #
-# Inky: The official Huge Menace Blender theme
+# Inky: Dark UI theme with muted gray tones and balanced colors
 # Copyright (C) 2026 Tristan S. & Ian J. (Huge Menace)
 # ~~~

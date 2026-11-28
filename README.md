@@ -1,6 +1,6 @@
 # Inky
 
-The official Huge Menace Blender theme
+Dark UI theme with muted gray tones and balanced colors
 
 Inky is a dark theme for Blender. Its panels and backgrounds use a narrow range of greys, so the interface stays quiet and your work stands out. The colours that carry meaning, such as the axes, selection, edge marks, keyframes and handles, are balanced to look equally bright and read clearly against the dark.
 
