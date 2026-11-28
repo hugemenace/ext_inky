@@ -1,7 +1,7 @@
 schema_version = "1.0.0"
 
 id = "inky"
-version = "1.4.0"
+version = "1.4.1"
 name = "Inky"
 tagline = "Dark UI theme with muted gray tones and balanced colors"
 maintainer = "Huge Menace <hello@hugemenace.co>"
