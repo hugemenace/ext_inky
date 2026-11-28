@@ -24,12 +24,12 @@ import xml.etree.ElementTree as ElementTree
 from pathlib import Path
 from dataclasses import dataclass
 
-from .colour import ColourError, oklch_to_hex
+from .color import ColorError, oklch_to_hex
 
 
 REFERENCE = re.compile(r"\{(?P<token>[a-z_]+\.[a-z0-9_]+)\}")
-# Blender writes each colour as `#rrggbb`, or `#rrggbbaa` if the colour has alpha.
-THEME_COLOUR = re.compile(r"#[0-9a-f]{6}(?:[0-9a-f]{2})?")
+# Blender writes each color as `#rrggbb`, or `#rrggbbaa` if the color has alpha.
+THEME_COLOR = re.compile(r"#[0-9a-f]{6}(?:[0-9a-f]{2})?")
 
 
 class BuildError(Exception):
@@ -53,15 +53,15 @@ def load_tokens(path: Path) -> dict[str, str]:
 
     for group, table in groups.items():
         if not isinstance(table, dict):
-            raise BuildError(f"{path.name}: {group} is not a table of colours")
+            raise BuildError(f"{path.name}: {group} is not a table of colors")
 
         for name, value in table.items():  # pyright: ignore[reportUnknownVariableType]
             if not isinstance(value, str):
-                raise BuildError(f"{path.name}: {group}.{name} is not an oklch(L C H) colour")
+                raise BuildError(f"{path.name}: {group}.{name} is not an oklch(L C H) color")
 
             try:
                 tokens[f"{group}.{name}"] = oklch_to_hex(value)
-            except ColourError as error:
+            except ColorError as error:
                 raise BuildError(f"{path.name}: {group}.{name} {error}") from error
 
     return tokens
@@ -104,5 +104,5 @@ def _check(xml: str) -> None:
             if "{" in value or "}" in value:
                 raise BuildError(f"{element.tag}.{name} has a reference not written as {{group.name}}: {value}")
 
-            if value.startswith("#") and not THEME_COLOUR.fullmatch(value):
-                raise BuildError(f"{element.tag}.{name} is not a #rrggbb or #rrggbbaa colour: {value}")
+            if value.startswith("#") and not THEME_COLOR.fullmatch(value):
+                raise BuildError(f"{element.tag}.{name} is not a #rrggbb or #rrggbbaa color: {value}")

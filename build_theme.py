@@ -33,7 +33,7 @@ OUTPUT = ROOT / "dist" / "inky.xml"
 
 def _parse_arguments() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description=f"Write the theme XML from {TEMPLATE.name}, with each token reference replaced by its colour.",
+        description=f"Write the theme XML from {TEMPLATE.name}, with each token reference replaced by its color.",
     )
     parser.add_argument("--output", type=Path, default=OUTPUT, help="The file to write. Defaults to dist/inky.xml.")
 

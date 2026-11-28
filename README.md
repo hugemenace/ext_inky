@@ -2,13 +2,13 @@
 
 Dark UI theme with muted gray tones and balanced colors
 
-Inky is a dark theme for Blender. Its panels and backgrounds use a narrow range of greys, so the interface stays quiet and your work stands out. The colours that carry meaning, such as the axes, selection, edge marks, keyframes and handles, are balanced to look equally bright and read clearly against the dark.
+Inky is a dark theme for Blender. Its panels and backgrounds use a narrow range of grays, so the interface stays quiet and your work stands out. The colors that carry meaning, such as the axes, selection, edge marks, keyframes and handles, are balanced to look equally bright and read clearly against the dark.
 
 ## Features
 
-- A dark interface with quiet greys for panels and widgets, and clear, readable text
-- One accent colour, Blender's own blue, for selections and active items in the interface
-- Colours balanced for brightness and saturation across every editor, keeping Blender's familiar hues
+- A dark interface with quiet grays for panels and widgets, and clear, readable text
+- One accent color, Blender's own blue, for selections and active items in the interface
+- Colors balanced for brightness and saturation across every editor, keeping Blender's familiar hues
 - Cameras, lights, empties and measurements that stay visible against the dark 3D Viewport
 - A radial vignette behind the 3D Viewport
 - A subtle grid in the 3D Viewport
@@ -49,7 +49,7 @@ Blender doesn't update an extension installed from disk. Install the next releas
 
 Blender applies Inky as soon as it is installed. To switch between Inky and another theme, open **Edit › Preferences › Themes** and choose a theme from the presets menu at the top. **Blender Dark** is Blender's own theme.
 
-[Inky Automator](https://github.com/hugemenace/ext_inky_automator) is an optional companion extension. It sets up every 3D Viewport for Inky in one click, with its matcap, cavity and overlays, and adapts the wire and vertex colours as you work, so curves and wireframes stay easy to see against the dark viewport.
+[Inky Automator](https://github.com/hugemenace/ext_inky_automator) is an optional companion extension. It sets up every 3D Viewport for Inky in one click, with its matcap, cavity and overlays, and adapts the wire and vertex colors as you work, so curves and wireframes stay easy to see against the dark viewport.
 
 ## Reporting Issues
 
@@ -71,8 +71,8 @@ python tooling/check.py
 
 The theme is built from two files:
 
-- `tokens.toml` holds the colours, each with a name such as `neutral.panel` or `accent.primary`. Most changes to the look are made here.
-- `inky.xml.template` holds every theme setting from Blender 4.5 onwards, with colours written as references to the tokens, such as `{neutral.panel}` or `{neutral.white}26` for a colour with alpha.
+- `tokens.toml` holds the colors, each with a name such as `neutral.panel` or `accent.primary`. Most changes to the look are made here.
+- `inky.xml.template` holds every theme setting from Blender 4.5 onwards, with colors written as references to the tokens, such as `{neutral.panel}` or `{neutral.white}26` for a color with alpha.
 
 `python build_theme.py` writes the theme to `dist/inky.xml`. To try it, open Blender with the built theme loaded, leaving your own preferences untouched:
 

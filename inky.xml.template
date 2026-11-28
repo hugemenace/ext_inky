@@ -1709,69 +1709,69 @@
     </bone_color_sets>
     <collection_color>
       <ThemeCollectionColor
-        color="{collection.colour_01}"
+        color="{collection.color_01}"
         >
       </ThemeCollectionColor>
       <ThemeCollectionColor
-        color="{collection.colour_02}"
+        color="{collection.color_02}"
         >
       </ThemeCollectionColor>
       <ThemeCollectionColor
-        color="{collection.colour_03}"
+        color="{collection.color_03}"
         >
       </ThemeCollectionColor>
       <ThemeCollectionColor
-        color="{collection.colour_04}"
+        color="{collection.color_04}"
         >
       </ThemeCollectionColor>
       <ThemeCollectionColor
-        color="{collection.colour_05}"
+        color="{collection.color_05}"
         >
       </ThemeCollectionColor>
       <ThemeCollectionColor
-        color="{collection.colour_06}"
+        color="{collection.color_06}"
         >
       </ThemeCollectionColor>
       <ThemeCollectionColor
-        color="{collection.colour_07}"
+        color="{collection.color_07}"
         >
       </ThemeCollectionColor>
       <ThemeCollectionColor
-        color="{collection.colour_08}"
+        color="{collection.color_08}"
         >
       </ThemeCollectionColor>
     </collection_color>
     <strip_color>
       <ThemeStripColor
-        color="{strip.colour_01}"
+        color="{strip.color_01}"
         >
       </ThemeStripColor>
       <ThemeStripColor
-        color="{strip.colour_02}"
+        color="{strip.color_02}"
         >
       </ThemeStripColor>
       <ThemeStripColor
-        color="{strip.colour_03}"
+        color="{strip.color_03}"
         >
       </ThemeStripColor>
       <ThemeStripColor
-        color="{strip.colour_04}"
+        color="{strip.color_04}"
         >
       </ThemeStripColor>
       <ThemeStripColor
-        color="{strip.colour_05}"
+        color="{strip.color_05}"
         >
       </ThemeStripColor>
       <ThemeStripColor
-        color="{strip.colour_06}"
+        color="{strip.color_06}"
         >
       </ThemeStripColor>
       <ThemeStripColor
-        color="{strip.colour_07}"
+        color="{strip.color_07}"
         >
       </ThemeStripColor>
       <ThemeStripColor
-        color="{strip.colour_08}"
+        color="{strip.color_08}"
         >
       </ThemeStripColor>
       <ThemeStripColor

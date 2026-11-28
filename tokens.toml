@@ -1,9 +1,9 @@
-# The colours `inky.xml.template` refers to, as `{group.name}`. A reference can be followed by
-# two hex digits of alpha, as in `{neutral.white}26`. Each value is an OKLCH colour, written
-# `oklch(L C H)` with the lightness from 0 to 1, so colours of equal lightness look equally
-# bright. The build converts each to `#rrggbb`, lowering the chroma of a colour sRGB cannot show.
+# The colors `inky.xml.template` refers to, as `{group.name}`. A reference can be followed by
+# two hex digits of alpha, as in `{neutral.white}26`. Each value is an OKLCH color, written
+# `oklch(L C H)` with the lightness from 0 to 1, so colors of equal lightness look equally
+# bright. The build converts each to `#rrggbb`, lowering the chroma of a color sRGB cannot show.
 
-# The greys, from darkest to lightest. Every grey in the theme is one of these.
+# The grays, from darkest to lightest. Every gray in the theme is one of these.
 [neutral]
 shadow = "oklch(0.000 0 0)"
 deep = "oklch(0.150 0 0)"
@@ -31,7 +31,7 @@ primary = "oklch(0.551 0.12 258)"
 dim = "oklch(0.431 0.10 258)"
 deep = "oklch(0.321 0.08 258)"
 
-# The 3D Viewport background is a radial gradient from `inner` at the centre to `outer` at the edges.
+# The 3D Viewport background is a radial gradient from `inner` at the center to `outer` at the edges.
 [viewport]
 inner = "oklch(0.180 0 0)"
 outer = "oklch(0.110 0 0)"
@@ -39,7 +39,7 @@ grid = "oklch(0.244 0 0)"
 grid_major = "oklch(0.244 0 0)"
 
 # The hues. Each group holds the tiers its hue uses, and a tier has one lightness
-# and chroma for every hue, so colours in the same role look equally bright:
+# and chroma for every hue, so colors in the same role look equally bright:
 #
 #   pale     0.86  0.062  unselected keyframe types and clip path keyframes
 #   light    0.85  0.147  active and highlighted: the active object, selected keyframes, gizmos
@@ -119,7 +119,7 @@ movieclip = "oklch(0.600 0.100 57.0)"
 text = "oklch(0.600 0.100 90.0)"
 transition = "oklch(0.600 0.100 289.0)"
 
-# The icon colours in the Outliner and the Properties editor keep Blender's hue for
+# The icon colors in the Outliner and the Properties editor keep Blender's hue for
 # each kind of data, at the bright tier, or the base tier for the autokey button.
 [icon]
 object = "oklch(0.74 0.123 59)"
@@ -150,30 +150,30 @@ foreach_geometry_element_zone = "oklch(0.500 0.085 258.0)"
 repeat_zone = "oklch(0.500 0.085 62.0)"
 simulation_zone = "oklch(0.500 0.085 331.0)"
 
-# The colour tags for collections and for strips, which keep Blender's hues with one lightness
-# and chroma for each set. The brown in each set is darker and greyer, as a brown has to be.
+# The color tags for collections and for strips, which keep Blender's hues with one lightness
+# and chroma for each set. The brown in each set is darker and grayer, as a brown has to be.
 [collection]
-colour_01 = "oklch(0.720 0.162 25.0)"
-colour_02 = "oklch(0.720 0.162 64.0)"
-colour_03 = "oklch(0.720 0.162 100.0)"
-colour_04 = "oklch(0.720 0.162 144.0)"
-colour_05 = "oklch(0.720 0.162 237.0)"
-colour_06 = "oklch(0.720 0.162 299.0)"
-colour_07 = "oklch(0.720 0.162 333.0)"
-colour_08 = "oklch(0.520 0.060 47.0)"
+color_01 = "oklch(0.720 0.162 25.0)"
+color_02 = "oklch(0.720 0.162 64.0)"
+color_03 = "oklch(0.720 0.162 100.0)"
+color_04 = "oklch(0.720 0.162 144.0)"
+color_05 = "oklch(0.720 0.162 237.0)"
+color_06 = "oklch(0.720 0.162 299.0)"
+color_07 = "oklch(0.720 0.162 333.0)"
+color_08 = "oklch(0.520 0.060 47.0)"
 
 [strip]
-colour_01 = "oklch(0.640 0.138 26.0)"
-colour_02 = "oklch(0.640 0.138 64.0)"
-colour_03 = "oklch(0.640 0.138 100.0)"
-colour_04 = "oklch(0.640 0.138 144.0)"
-colour_05 = "oklch(0.640 0.138 236.0)"
-colour_06 = "oklch(0.640 0.138 299.0)"
-colour_07 = "oklch(0.640 0.138 333.0)"
-colour_08 = "oklch(0.520 0.060 46.0)"
+color_01 = "oklch(0.640 0.138 26.0)"
+color_02 = "oklch(0.640 0.138 64.0)"
+color_03 = "oklch(0.640 0.138 100.0)"
+color_04 = "oklch(0.640 0.138 144.0)"
+color_05 = "oklch(0.640 0.138 236.0)"
+color_06 = "oklch(0.640 0.138 299.0)"
+color_07 = "oklch(0.640 0.138 333.0)"
+color_08 = "oklch(0.520 0.060 46.0)"
 
-# Bone colour sets keep each set's hue and chroma, so the greyer sets stay
-# grey. Normal, selected and active have one lightness each across every set.
+# Bone color sets keep each set's hue and chroma, so the grayer sets stay
+# gray. Normal, selected and active have one lightness each across every set.
 [bone]
 set_01_active = "oklch(0.780 0.185 28.0)"
 set_01_normal = "oklch(0.500 0.185 28.0)"

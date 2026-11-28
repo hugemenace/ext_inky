@@ -23,7 +23,7 @@ import tomllib
 
 from pathlib import Path
 from tooling.lib.blender_session import BLENDERS, SKIP_REASON
-from theme_build.colour import OKLCH, ColourError, oklch_to_hex
+from theme_build.color import OKLCH, ColorError, oklch_to_hex
 from theme_schema.schema import export, is_struct, read_entries
 from theme_build.build import Built, BuildError, build, load_tokens
 
@@ -36,8 +36,8 @@ HUES = ["red", "orange", "amber", "yellow", "green", "teal", "blue", "purple", "
 LIGHTNESS_OFFSETS = {"yellow": 0.05, "red": -0.03}
 
 
-# If a colour has no alpha channel, Blender drops the alpha of a `#rrggbbaa` value. A setting that gained an
-# alpha channel in a later version is written with alpha, so the older versions export only its first six digits.
+# If a color has no alpha channel, Blender drops the alpha of a `#rrggbbaa` value. A setting that gained an alpha
+# channel in a later version is written with alpha, so the older versions export only its first six digits.
 def as_loaded(expected: str | None, exported: str) -> str | None:
     if expected is not None and len(exported) == RGB and exported.startswith("#"):
         return expected[:RGB]
@@ -60,30 +60,30 @@ def test_tokens_are_read_by_group_and_name(tmp_path: Path) -> None:
     assert load_tokens(path) == TOKENS
 
 
-def test_a_token_that_is_not_a_colour_is_an_error(tmp_path: Path) -> None:
+def test_a_token_that_is_not_a_color_is_an_error(tmp_path: Path) -> None:
     path = write_tokens(tmp_path, '[neutral]\nbase = "#131313"\n')
 
-    with pytest.raises(BuildError, match=r"neutral.base is not an oklch\(L C H\) colour"):
+    with pytest.raises(BuildError, match=r"neutral.base is not an oklch\(L C H\) color"):
         load_tokens(path)
 
 
 def test_a_token_outside_a_group_is_an_error(tmp_path: Path) -> None:
     path = write_tokens(tmp_path, 'base = "oklch(0.186 0 0)"\n')
 
-    with pytest.raises(BuildError, match="base is not a table of colours"):
+    with pytest.raises(BuildError, match="base is not a table of colors"):
         load_tokens(path)
 
 
-def test_a_grey_has_equal_channels() -> None:
+def test_a_gray_has_equal_channels() -> None:
     assert oklch_to_hex("oklch(0.5 0 0)") == "#636363"
 
 
-def test_a_colour_outside_srgb_keeps_its_lightness_and_hue_and_loses_chroma() -> None:
+def test_a_color_outside_srgb_keeps_its_lightness_and_hue_and_loses_chroma() -> None:
     assert oklch_to_hex("oklch(0.8 0.3 250)") == oklch_to_hex("oklch(0.8 0.1049 250)")
 
 
 def test_a_lightness_above_one_is_an_error() -> None:
-    with pytest.raises(ColourError, match="lightness above 1"):
+    with pytest.raises(ColorError, match="lightness above 1"):
         oklch_to_hex("oklch(1.2 0 0)")
 
 
@@ -109,8 +109,8 @@ def test_a_reference_written_wrongly_is_an_error() -> None:
         build('<bpy><Theme back="{base}"></Theme></bpy>', TOKENS)
 
 
-def test_a_colour_with_partial_alpha_is_an_error() -> None:
-    with pytest.raises(BuildError, match="Theme.back is not a #rrggbb or #rrggbbaa colour: #1313138"):
+def test_a_color_with_partial_alpha_is_an_error() -> None:
+    with pytest.raises(BuildError, match="Theme.back is not a #rrggbb or #rrggbbaa color: #1313138"):
         build('<bpy><Theme back="{neutral.base}8"></Theme></bpy>', TOKENS)
 
 

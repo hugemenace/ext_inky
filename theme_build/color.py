@@ -37,7 +37,7 @@ LMS_TO_LINEAR_RGB = (
 
 # Enough halvings of the chroma to come within one step of an 8-bit channel.
 GAMUT_STEPS = 24
-# Allows for the rounding in the matrices, so a grey or a colour on the gamut's edge is not reduced.
+# Allows for the rounding in the matrices, so a gray or a color on the gamut's edge is not reduced.
 GAMUT_TOLERANCE = 1e-6
 CHANNEL_MAX = 255
 
@@ -48,7 +48,7 @@ SRGB_GAMMA = 2.4
 SRGB_OFFSET = 0.055
 
 
-class ColourError(ValueError):
+class ColorError(ValueError):
     pass
 
 
@@ -56,12 +56,12 @@ def oklch_to_hex(text: str) -> str:
     match = OKLCH.fullmatch(text)
 
     if match is None:
-        raise ColourError("is not an oklch(L C H) colour")
+        raise ColorError("is not an oklch(L C H) color")
 
     lightness, chroma, hue = float(match["lightness"]), float(match["chroma"]), float(match["hue"])
 
     if lightness > 1:
-        raise ColourError("has a lightness above 1")
+        raise ColorError("has a lightness above 1")
 
     rgb = _linear_rgb(lightness, chroma, hue)
 
